@@ -3,15 +3,7 @@ package unavarra.is.practica7.ejercicios;
 public class Ejercicio1 {
     
     public static Boolean linea(String s){
-        if(s.startsWith("A")){
-            if(s.endsWith("S")) {
-                return true;
-            }
-            return false;
-        }
-        else{
-            return false;
-        }
+        return s.startsWith("A") && s.endsWith("S");
     }
 
     public static void main(String[] args) {

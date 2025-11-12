@@ -3,24 +3,16 @@ package unavarra.is.practica7.ejercicios;
 public class Ejercicio3 {
 
     public static String horaMinutoSegundo(int h, int m, int s){
-        String resul = "";
-        if(h>0 && h<24){
-            if(m>0 && m<60){
-                if(s>0 && s<60){
-                    resul = "correcto";
-                }
-                else{
-                    resul = "segundos incorrectos";
-                }
-            }
-            else{
-                resul = "minutos incorrectos";
-            }
+        if (h<0 || h >=24) {
+            return "hora incorrecta";
         }
-        else{
-            resul = "hora incorrecta";
+        if (m<0 || m >=60) {
+            return "minutos incorrectos";
         }
-        return resul;
+        if (s<0 || s >=60) {
+            return "segundos incorrectos";
+        }
+        return "correcto";
     }
 
     public static void main(String[] args) {
